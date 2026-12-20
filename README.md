@@ -4,7 +4,7 @@ A dual-node ambient temperature & humidity-controlled smart BLDC ceiling fan pro
 
 ## Demo Video
 Watch the working prototype demonstration on YouTube:
-**[SYNC5 – Smart BLDC Ceiling Fan Prototype | ATOM QUEST 2026 Demo](https://youtu.be/VkF4b-62BFM)**
+**[SYNC5 – Smart BLDC Ceiling Fan Prototype | ATOM QUEST 2026 Demo](https://youtu.be/0yl7NFgYHRg)**
 
 ## Project Overview
 Instead of relying on manual speed changes or ceiling-level temperature readings, this system separates sensing from actuation:
